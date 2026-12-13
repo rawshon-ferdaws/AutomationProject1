@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="8.258">
+    <properties></properties>
+
+
+
+            <testcase
+                name="handleAlerts"
+                time="5.191"
+                classname="org.xyz.automation.abc.KeyboardMouseWindowsAlertsFarames">
+            </testcase>
+            <testcase
+                name="handleFrames"
+                time="3.067"
+                classname="org.xyz.automation.abc.KeyboardMouseWindowsAlertsFarames">
+            </testcase>
+</testsuite>

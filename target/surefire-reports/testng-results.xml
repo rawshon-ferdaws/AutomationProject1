@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-09T12:14:03 PST" name="Surefire suite" finished-at="2026-11-09T12:14:03 PST" duration-ms="44">
+    <groups>
+    </groups>
+    <test started-at="2026-11-09T12:14:03 PST" name="Surefire test" finished-at="2026-11-09T12:14:03 PST" duration-ms="44">
+      <class name="testngdemo.TestScenario1">
+        <test-method signature="first_testcase()[pri:0, instance:testngdemo.TestScenario1@797badd3]" started-at="2026-11-09T12:14:03 PST" name="first_testcase" finished-at="2026-11-09T12:14:03 PST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- first_testcase -->
+        <test-method signature="second_testcase()[pri:0, instance:testngdemo.TestScenario1@797badd3]" started-at="2026-11-09T12:14:03 PST" name="second_testcase" finished-at="2026-11-09T12:14:03 PST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- second_testcase -->
+        <test-method signature="third_case()[pri:0, instance:testngdemo.TestScenario1@797badd3]" started-at="2026-11-09T12:14:03 PST" name="third_case" finished-at="2026-11-09T12:14:03 PST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- third_case -->
+      </class> <!-- testngdemo.TestScenario1 -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="3"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.542">
+    <properties></properties>
+
+
+
+            <testcase
+                name="tc02_validate_login_functionality_invalid_credentials"
+                time="0.309"
+                classname="org.wipro.auto.saucedemo.testcase.LoginScenario_DD">
+            </testcase>
+            <testcase
+                name="tc02_validate_login_functionality_invalid_credentials"
+                time="0.112"
+                classname="org.wipro.auto.saucedemo.testcase.LoginScenario_DD">
+            </testcase>
+            <testcase
+                name="tc02_validate_login_functionality_invalid_credentials"
+                time="0.121"
+                classname="org.wipro.auto.saucedemo.testcase.LoginScenario_DD">
+            </testcase>
+</testsuite>

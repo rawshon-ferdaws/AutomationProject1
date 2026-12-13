@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="1"
+           failures="1"
+           errors="0"
+           skipped="0"
+           time="5.157">
+    <properties></properties>
+
+            <testcase
+                name="calendar_icon"
+                time="5.157"
+                classname="org.xyz.automation.abc.Calendars">
+
+            <failure type="org.openqa.selenium.ElementClickInterceptedException" message="element click intercepted: Element &lt;div class=&quot;SearchBoxTextDescription__title&quot; data-selenium=&quot;checkInText&quot;&gt;...&lt;/div&gt; is not clickable at point (391, 299). Other element would receive the click: &lt;iframe data-testid=&quot;popup&quot; data-height-ratio=&quot;1&quot; srcdoc=&quot;&amp;lt;!--build-once--&amp;gt;
+
+
+
+
+
+&amp;lt;div class=&amp;quot;agd-custmkt-6983&amp;quot; data-variant=&amp;quot;B1&amp;quot;&amp;gt;
+  &amp;lt;style&amp;gt;
+    .agd-custmkt-6983 {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      background: rgba(4, 7, 10, 0.48);
+      font-family: &amp;quot;SF Pro Display&amp;quot;, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, sans-serif;
+      color: #252c38;
+    }
+    /* Show / dismiss animation — fade only (0.3s linear, same as the helper&apos;s
+       overlay fade). `.show` is toggled by the script at the bottom.          */
+    .agd-custmkt-6983 { opacity: 0; transition: opacity 0.3s linear; }
+    .agd-custmkt-6983.show { opacity: 1; }
+
+    .agd-custmkt-6983 *,
+    .agd-custmkt-6983 *::before,
+    .agd-custmkt-6983 *::after { box-sizing: border-box; }
+
+    /* Modal canvas — 905x502. The card sits at y=68; the hero illustration
+       pokes above it. Close sits top-right of the canvas.                 */
+    .agd-custmkt-6983 .agd-modal {
+      position: relative;
+      width: 905px;
+      height: 502px;
+    }
+
+    /* Close button — grey circle with white X, from Figma 99:31977.       */
+    .agd-custmkt-6983 .agd-close {
+      position: absolute;
+      top: 32px;      /* 32px button + 4px gap =&amp;gt; fully above the card (card top = 68px) */
+      right: 165px;   /* ~aligned with the card&apos;s right edge (168.8px from canvas right) */
+      z-index: 2;
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: #c6c4c5;
+      box-shadow: 0 1.778px 3.111px rgba(4, 7, 10, 0.24);
+      cursor: pointer;
+    }
+    .agd-custmkt-6983 .agd-close::before,
+    .agd-custmkt-6983 .agd-close::after {
+      content: &amp;quot;&amp;quot;;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 15px;
+      height: 2px;
+      background: #ffffff;
+      border-radius: 1px;
+      transform-origin: center;
+    }
+    .agd-custmkt-6983 .agd-close::before { transform: translate(-50%, -50%) rotate(45deg); }
+    .agd-custmkt-6983 .agd-close::after  { transform: translate(-50%, -50%) rotate(-45deg); }
+
+    /* Hero illustrations — both variants, positioned over the card top.   */
+    .agd-custmkt-6983 .agd-hero-suitcase {
+      position: absolute;
+      top: -42px;
+      left: 242px;
+      width: 215px;
+      height: 204px;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .agd-custmkt-6983 .agd-hero-coupon {
+      position: absolute;
+      top: -32px;
+      left: 349.5px;
+      width: 200px;
+      height: 200px;
+      object-fit: contain;
+      pointer-events: none;
+    }
+
+    /* The white rounded card — identical frame for both variants.          */
+    .agd-custmkt-6983 .agd-card {
+      position: absolute;
+      top: 68px;
+      left: 168.8px;
+      width: 567.4px;
+      height: 434px;
+      background: #ffffff;
+      border-radius: 32px;
+    }
+
+    /* ---------- B1 (Hypothesis 1C Final) --------------------------------
+       Card is flex-row, two columns aligned to the card bottom.           */
+    .agd-custmkt-6983 .agd-card--b1 {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 24px;
+      padding: 24px;
+    }
+    .agd-custmkt-6983 .agd-b1-left {
+      width: 300px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 15px;
+      padding-bottom: 31px;
+    }
+    .agd-custmkt-6983 .agd-b1-headline {
+      margin: 0;
+      width: 301px;
+      font-size: 23px;
+      font-weight: 600;
+      line-height: 27px;
+      text-align: center;
+      color: #252c38;
+    }
+    /* Each coupon row = two independently-rounded tiles (icon + text) with a
+       dashed perforation line between them, Figma 99:31981-85 style. */
+    .agd-custmkt-6983 .agd-coupon {
+      position: relative;
+      display: flex;
+      align-items: stretch;
+      width: 300px;
+      height: 60px;
+    }
+    .agd-custmkt-6983 .agd-coupon::before {
+      /* Vertical dashed divider — 4px dash + 4px gap, confined to the row&apos;s height.
+         The 15px gap between rows gives clear visual separation between dividers. */
+      content: &amp;quot;&amp;quot;;
+      position: absolute;
+      left: 60px;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background-image: linear-gradient(to bottom, #ffffff 50%, transparent 50%);
+      background-size: 1px 8px;
+      background-repeat: repeat-y;
+      pointer-events: none;
+    }
+    .agd-custmkt-6983 .agd-coupon__icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .agd-custmkt-6983 .agd-coupon__icon img { width: 36px; height: 36px; display: block; }
+    .agd-custmkt-6983 .agd-coupon__text {
+      flex: 1;
+      height: 60px;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 10px;
+    }
+    .agd-custmkt-6983 .agd-coupon__label {
+      font-family: &amp;quot;SF Pro Text&amp;quot;, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 14px;
+      color: #252c38;
+    }
+    .agd-custmkt-6983 .agd-coupon__value {
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 21px;
+      color: #252c38;
+    }
+    .agd-custmkt-6983 .agd-coupon--hotel      .agd-coupon__icon,
+    .agd-custmkt-6983 .agd-coupon--hotel      .agd-coupon__text { background: #fee9e5; }
+    .agd-custmkt-6983 .agd-coupon--flights    .agd-coupon__icon,
+    .agd-custmkt-6983 .agd-coupon--flights    .agd-coupon__text { background: #f2ebfc; }
+    .agd-custmkt-6983 .agd-coupon--activities .agd-coupon__icon,
+    .agd-custmkt-6983 .agd-coupon--activities .agd-coupon__text { background: #f3efd8; }
+
+    .agd-custmkt-6983 .agd-b1-right {
+      width: 195.4px;
+      background: #eff4fc;
+      border-radius: 10px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      align-self: center;
+    }
+    .agd-custmkt-6983 .agd-b1-scan {
+      margin: 0;
+      font-size: 23px;
+      font-weight: 600;
+      line-height: 27px;
+      text-align: center;
+      color: #252c38;
+    }
+    .agd-custmkt-6983 .agd-b1-qr { width: 144.6px; height: 144.6px; display: block; object-fit: cover; }
+    .agd-custmkt-6983 .agd-b1-stores { display: flex; flex-direction: column; gap: 6px; }
+    .agd-custmkt-6983 .agd-b1-stores img { width: 147.4px; display: block; }
+
+    /* ---------- B2 (Hypothesis 2A Final) --------------------------------
+       Card is flex-column, top-padded to clear the coupon-ticket hero.    */
+    .agd-custmkt-6983 .agd-card--b2 {
+      padding: 92.457px 24px 24px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+    .agd-custmkt-6983 .agd-b2-inner {
+      width: 432px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+    .agd-custmkt-6983 .agd-b2-headline {
+      margin: 0;
+      width: 361.2px;
+      font-size: 27.6px;
+      font-weight: 600;
+      line-height: 32.4px;
+      text-align: center;
+      color: #0d1118;
+    }
+    .agd-custmkt-6983 .agd-b2-claim {
+      width: 408px;
+      height: 225px;
+      background: #eff4fc;
+      border-radius: 12px;
+      padding: 14px 19.2px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    .agd-custmkt-6983 .agd-b2-scan {
+      margin: 0;
+      font-family: &amp;quot;SF Pro Text&amp;quot;, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, &amp;quot;Helvetica Neue&amp;quot;, Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 31.2px;
+      text-align: center;
+      color: #2066dd;
+    }
+    .agd-custmkt-6983 .agd-b2-qrrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 19.2px;
+    }
+    .agd-custmkt-6983 .agd-b2-qr { width: 153px; height: 153px; display: block; object-fit: cover; }
+    .agd-custmkt-6983 .agd-b2-stores { display: flex; flex-direction: column; gap: 12px; }
+    .agd-custmkt-6983 .agd-b2-stores img { width: 157.26px; display: block; }
+
+    /* Fit smaller viewports — host page may further override.              */
+    @media (max-width: 1000px) {
+      .agd-custmkt-6983 .agd-modal { transform: scale(0.85); transform-origin: center; }
+    }
+    @media (max-width: 820px) {
+      .agd-custmkt-6983 .agd-modal { transform: scale(0.70); transform-origin: center; }
+    }
+  &amp;lt;/style&amp;gt;
+
+  &amp;lt;div class=&amp;quot;agd-modal&amp;quot;&amp;gt;
+    &amp;lt;button type=&amp;quot;button&amp;quot; class=&amp;quot;agd-close&amp;quot; aria-label=&amp;quot;Close&amp;quot;&amp;gt;&amp;lt;/button&amp;gt;
+
+      &amp;lt;div class=&amp;quot;agd-card agd-card--b1&amp;quot; role=&amp;quot;dialog&amp;quot; aria-modal=&amp;quot;true&amp;quot; aria-label=&amp;quot;Unlock exclusive deals, only in the Agoda app!&amp;quot;&amp;gt;
+        &amp;lt;div class=&amp;quot;agd-b1-left&amp;quot;&amp;gt;
+          &amp;lt;h2 class=&amp;quot;agd-b1-headline&amp;quot;&amp;gt;Unlock exclusive deals, only in the Agoda app!&amp;lt;/h2&amp;gt;
+
+          &amp;lt;div class=&amp;quot;agd-coupon agd-coupon--hotel&amp;quot;&amp;gt;
+            &amp;lt;div class=&amp;quot;agd-coupon__icon&amp;quot;&amp;gt;&amp;lt;img src=&amp;quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/icon_hotel_5e5a.svg&amp;quot; alt=&amp;quot;&amp;quot; /&amp;gt;&amp;lt;/div&amp;gt;
+            &amp;lt;div class=&amp;quot;agd-coupon__text&amp;quot;&amp;gt;
+              &amp;lt;div class=&amp;quot;agd-coupon__label&amp;quot;&amp;gt;Hotel Discount Coupon&amp;lt;/div&amp;gt;
+              &amp;lt;div class=&amp;quot;agd-coupon__value&amp;quot;&amp;gt;Up to 17% off&amp;lt;/div&amp;gt;
+            &amp;lt;/div&amp;gt;
+          &amp;lt;/div&amp;gt;
+
+          &amp;lt;div class=&amp;quot;agd-coupon agd-coupon--flights&amp;quot;&amp;gt;
+            &amp;lt;div class=&amp;quot;agd-coupon__icon&amp;quot;&amp;gt;&amp;lt;img src=&amp;quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/icon_flight_ba5d.svg&amp;quot; alt=&amp;quot;&amp;quot; /&amp;gt;&amp;lt;/div&amp;gt;
+            &amp;lt;div class=&amp;quot;agd-coupon__text&amp;quot;&amp;gt;
+              &amp;lt;div class=&amp;quot;agd-coupon__label&amp;quot;&amp;gt;Flights Discount Coupon&amp;lt;/div&amp;gt;
+              &amp;lt;div class=&amp;quot;agd-coupon__value&amp;quot;&amp;gt;Up to 7% off&amp;lt;/div&amp;gt;
+            &amp;lt;/div&amp;gt;
+          &amp;lt;/div&amp;gt;
+
+          &amp;lt;div class=&amp;quot;agd-coupon agd-coupon--activities&amp;quot;&amp;gt;
+            &amp;lt;div class=&amp;quot;agd-coupon__icon&amp;quot;&amp;gt;&amp;lt;img src=&amp;quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/icon_ferris_wheel_9769.svg&amp;quot; alt=&amp;quot;&amp;quot; /&amp;gt;&amp;lt;/div&amp;gt;
+            &amp;lt;div class=&amp;quot;agd-coupon__text&amp;quot;&amp;gt;
+              &amp;lt;div class=&amp;quot;agd-coupon__label&amp;quot;&amp;gt;Activities Discount Coupon&amp;lt;/div&amp;gt;
+              &amp;lt;div class=&amp;quot;agd-coupon__value&amp;quot;&amp;gt;Up to 20% off&amp;lt;/div&amp;gt;
+            &amp;lt;/div&amp;gt;
+          &amp;lt;/div&amp;gt;
+        &amp;lt;/div&amp;gt;
+
+        &amp;lt;div class=&amp;quot;agd-b1-right&amp;quot;&amp;gt;
+          &amp;lt;h3 class=&amp;quot;agd-b1-scan&amp;quot;&amp;gt;Scan to install&amp;lt;/h3&amp;gt;
+          &amp;lt;img class=&amp;quot;agd-b1-qr&amp;quot; src=&amp;quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/qr_b1_c93f.png&amp;quot; alt=&amp;quot;Scan to install&amp;quot; /&amp;gt;
+          &amp;lt;div class=&amp;quot;agd-b1-stores&amp;quot;&amp;gt;
+            &amp;lt;img src=&amp;quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/badge_apple_app_store_aab0.svg&amp;quot; alt=&amp;quot;Download on the App Store&amp;quot; /&amp;gt;
+            &amp;lt;img src=&amp;quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/badge_google_play_6358.svg&amp;quot; alt=&amp;quot;Get it on Google Play&amp;quot; /&amp;gt;
+          &amp;lt;/div&amp;gt;
+        &amp;lt;/div&amp;gt;
+      &amp;lt;/div&amp;gt;
+      &amp;lt;img class=&amp;quot;agd-hero-suitcase&amp;quot; src=&amp;quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/suitcase_illustration_5200.png&amp;quot; alt=&amp;quot;&amp;quot; /&amp;gt;
+  &amp;lt;/div&amp;gt;
+
+  &amp;lt;script&amp;gt;
+    (function () {
+      var overlay = document.currentScript &amp;amp;&amp;amp; document.currentScript.closest(&apos;.agd-custmkt-6983&apos;);
+      if (!overlay) overlay = document.querySelector(&apos;.agd-custmkt-6983[data-variant=&amp;quot;B1&amp;quot;]&apos;);
+      if (!overlay) return;
+
+      var dismissDuration = 300;
+
+      // Animate in: same 300ms delay as the helper&apos;s showCuscoNotification().
+      setTimeout(function () {
+        overlay.classList.add(&apos;show&apos;);
+      }, dismissDuration);
+
+      // Animate out, then remove from the DOM (helper&apos;s hideCuscoPopup()).
+      var closing = false;
+      function dismiss() {
+        if (closing) return;
+        closing = true;
+        overlay.classList.remove(&apos;show&apos;);
+        setTimeout(function () {
+          overlay.parentNode &amp;amp;&amp;amp; overlay.parentNode.removeChild(overlay);
+          window.jsBridge.closeMessage();
+        }, dismissDuration);
+      }
+
+      var closeBtn = overlay.querySelector(&apos;.agd-close&apos;);
+      if (closeBtn) {
+        closeBtn.addEventListener(&apos;click&apos;, function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          window.jsBridge.logClick(&apos;X&apos;);
+          dismiss();
+        });
+      }
+
+      // Click-outside-the-card dismisses too.
+      overlay.addEventListener(&apos;click&apos;, function (e) {
+        // Anything that is not inside the white card dismisses (the transparent
+        // 905x502 .agd-modal canvas around the card must not swallow the click).
+        if (!e.target.closest(&apos;.agd-card&apos;)) {
+          window.jsBridge.logClick(&apos;overlay&apos;);
+          dismiss();
+        }
+      });
+    })();
+  &amp;lt;/script&amp;gt;
+&amp;lt;/div&amp;gt;&quot; sandbox=&quot;allow-scripts allow-same-origin allow-top-navigation-by-user-activation&quot; title=&quot;Popup Content&quot; style=&quot;width: 100%; height: 100%; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; position: absolute; inset: 0px; z-index: 1050; pointer-events: auto;&quot;&gt;&lt;/iframe&gt;
+  (Session info: MicrosoftEdge=158.0.4370.61)
+Build info: version: &apos;4.52.0&apos;, revision: &apos;5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.13&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [91f3738239937712f55e19db2760ff4e, clickElement {id=f.4234C817431358E362051B79ACB98B74.d.1AB03111FFFBA5FDBFEF6BA88CC5E1ED.e.72}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 17440, ms:edgeOptions: {debuggerAddress: localhost:53694}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\rusai\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53694/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (91f3738239937712f55e19db2760ff4e)] -&gt; css selector: [data-selenium=&apos;checkInText&apos;]]
+Session ID: 91f3738239937712f55e19db2760ff4e">
+                <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <div class="SearchBoxTextDescription__title" data-selenium="checkInText">...</div> is not clickable at point (391, 299). Other element would receive the click: <iframe data-testid="popup" data-height-ratio="1" srcdoc="&lt;!--build-once--&gt;
+
+
+
+
+
+&lt;div class=&quot;agd-custmkt-6983&quot; data-variant=&quot;B1&quot;&gt;
+  &lt;style&gt;
+    .agd-custmkt-6983 {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      background: rgba(4, 7, 10, 0.48);
+      font-family: &quot;SF Pro Display&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif;
+      color: #252c38;
+    }
+    /* Show / dismiss animation — fade only (0.3s linear, same as the helper's
+       overlay fade). `.show` is toggled by the script at the bottom.          */
+    .agd-custmkt-6983 { opacity: 0; transition: opacity 0.3s linear; }
+    .agd-custmkt-6983.show { opacity: 1; }
+
+    .agd-custmkt-6983 *,
+    .agd-custmkt-6983 *::before,
+    .agd-custmkt-6983 *::after { box-sizing: border-box; }
+
+    /* Modal canvas — 905x502. The card sits at y=68; the hero illustration
+       pokes above it. Close sits top-right of the canvas.                 */
+    .agd-custmkt-6983 .agd-modal {
+      position: relative;
+      width: 905px;
+      height: 502px;
+    }
+
+    /* Close button — grey circle with white X, from Figma 99:31977.       */
+    .agd-custmkt-6983 .agd-close {
+      position: absolute;
+      top: 32px;      /* 32px button + 4px gap =&gt; fully above the card (card top = 68px) */
+      right: 165px;   /* ~aligned with the card's right edge (168.8px from canvas right) */
+      z-index: 2;
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: #c6c4c5;
+      box-shadow: 0 1.778px 3.111px rgba(4, 7, 10, 0.24);
+      cursor: pointer;
+    }
+    .agd-custmkt-6983 .agd-close::before,
+    .agd-custmkt-6983 .agd-close::after {
+      content: &quot;&quot;;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 15px;
+      height: 2px;
+      background: #ffffff;
+      border-radius: 1px;
+      transform-origin: center;
+    }
+    .agd-custmkt-6983 .agd-close::before { transform: translate(-50%, -50%) rotate(45deg); }
+    .agd-custmkt-6983 .agd-close::after  { transform: translate(-50%, -50%) rotate(-45deg); }
+
+    /* Hero illustrations — both variants, positioned over the card top.   */
+    .agd-custmkt-6983 .agd-hero-suitcase {
+      position: absolute;
+      top: -42px;
+      left: 242px;
+      width: 215px;
+      height: 204px;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .agd-custmkt-6983 .agd-hero-coupon {
+      position: absolute;
+      top: -32px;
+      left: 349.5px;
+      width: 200px;
+      height: 200px;
+      object-fit: contain;
+      pointer-events: none;
+    }
+
+    /* The white rounded card — identical frame for both variants.          */
+    .agd-custmkt-6983 .agd-card {
+      position: absolute;
+      top: 68px;
+      left: 168.8px;
+      width: 567.4px;
+      height: 434px;
+      background: #ffffff;
+      border-radius: 32px;
+    }
+
+    /* ---------- B1 (Hypothesis 1C Final) --------------------------------
+       Card is flex-row, two columns aligned to the card bottom.           */
+    .agd-custmkt-6983 .agd-card--b1 {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 24px;
+      padding: 24px;
+    }
+    .agd-custmkt-6983 .agd-b1-left {
+      width: 300px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 15px;
+      padding-bottom: 31px;
+    }
+    .agd-custmkt-6983 .agd-b1-headline {
+      margin: 0;
+      width: 301px;
+      font-size: 23px;
+      font-weight: 600;
+      line-height: 27px;
+      text-align: center;
+      color: #252c38;
+    }
+    /* Each coupon row = two independently-rounded tiles (icon + text) with a
+       dashed perforation line between them, Figma 99:31981-85 style. */
+    .agd-custmkt-6983 .agd-coupon {
+      position: relative;
+      display: flex;
+      align-items: stretch;
+      width: 300px;
+      height: 60px;
+    }
+    .agd-custmkt-6983 .agd-coupon::before {
+      /* Vertical dashed divider — 4px dash + 4px gap, confined to the row's height.
+         The 15px gap between rows gives clear visual separation between dividers. */
+      content: &quot;&quot;;
+      position: absolute;
+      left: 60px;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background-image: linear-gradient(to bottom, #ffffff 50%, transparent 50%);
+      background-size: 1px 8px;
+      background-repeat: repeat-y;
+      pointer-events: none;
+    }
+    .agd-custmkt-6983 .agd-coupon__icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .agd-custmkt-6983 .agd-coupon__icon img { width: 36px; height: 36px; display: block; }
+    .agd-custmkt-6983 .agd-coupon__text {
+      flex: 1;
+      height: 60px;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 10px;
+    }
+    .agd-custmkt-6983 .agd-coupon__label {
+      font-family: &quot;SF Pro Text&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 14px;
+      color: #252c38;
+    }
+    .agd-custmkt-6983 .agd-coupon__value {
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 21px;
+      color: #252c38;
+    }
+    .agd-custmkt-6983 .agd-coupon--hotel      .agd-coupon__icon,
+    .agd-custmkt-6983 .agd-coupon--hotel      .agd-coupon__text { background: #fee9e5; }
+    .agd-custmkt-6983 .agd-coupon--flights    .agd-coupon__icon,
+    .agd-custmkt-6983 .agd-coupon--flights    .agd-coupon__text { background: #f2ebfc; }
+    .agd-custmkt-6983 .agd-coupon--activities .agd-coupon__icon,
+    .agd-custmkt-6983 .agd-coupon--activities .agd-coupon__text { background: #f3efd8; }
+
+    .agd-custmkt-6983 .agd-b1-right {
+      width: 195.4px;
+      background: #eff4fc;
+      border-radius: 10px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      align-self: center;
+    }
+    .agd-custmkt-6983 .agd-b1-scan {
+      margin: 0;
+      font-size: 23px;
+      font-weight: 600;
+      line-height: 27px;
+      text-align: center;
+      color: #252c38;
+    }
+    .agd-custmkt-6983 .agd-b1-qr { width: 144.6px; height: 144.6px; display: block; object-fit: cover; }
+    .agd-custmkt-6983 .agd-b1-stores { display: flex; flex-direction: column; gap: 6px; }
+    .agd-custmkt-6983 .agd-b1-stores img { width: 147.4px; display: block; }
+
+    /* ---------- B2 (Hypothesis 2A Final) --------------------------------
+       Card is flex-column, top-padded to clear the coupon-ticket hero.    */
+    .agd-custmkt-6983 .agd-card--b2 {
+      padding: 92.457px 24px 24px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+    .agd-custmkt-6983 .agd-b2-inner {
+      width: 432px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+    .agd-custmkt-6983 .agd-b2-headline {
+      margin: 0;
+      width: 361.2px;
+      font-size: 27.6px;
+      font-weight: 600;
+      line-height: 32.4px;
+      text-align: center;
+      color: #0d1118;
+    }
+    .agd-custmkt-6983 .agd-b2-claim {
+      width: 408px;
+      height: 225px;
+      background: #eff4fc;
+      border-radius: 12px;
+      padding: 14px 19.2px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+    .agd-custmkt-6983 .agd-b2-scan {
+      margin: 0;
+      font-family: &quot;SF Pro Text&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 31.2px;
+      text-align: center;
+      color: #2066dd;
+    }
+    .agd-custmkt-6983 .agd-b2-qrrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 19.2px;
+    }
+    .agd-custmkt-6983 .agd-b2-qr { width: 153px; height: 153px; display: block; object-fit: cover; }
+    .agd-custmkt-6983 .agd-b2-stores { display: flex; flex-direction: column; gap: 12px; }
+    .agd-custmkt-6983 .agd-b2-stores img { width: 157.26px; display: block; }
+
+    /* Fit smaller viewports — host page may further override.              */
+    @media (max-width: 1000px) {
+      .agd-custmkt-6983 .agd-modal { transform: scale(0.85); transform-origin: center; }
+    }
+    @media (max-width: 820px) {
+      .agd-custmkt-6983 .agd-modal { transform: scale(0.70); transform-origin: center; }
+    }
+  &lt;/style&gt;
+
+  &lt;div class=&quot;agd-modal&quot;&gt;
+    &lt;button type=&quot;button&quot; class=&quot;agd-close&quot; aria-label=&quot;Close&quot;&gt;&lt;/button&gt;
+
+      &lt;div class=&quot;agd-card agd-card--b1&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-label=&quot;Unlock exclusive deals, only in the Agoda app!&quot;&gt;
+        &lt;div class=&quot;agd-b1-left&quot;&gt;
+          &lt;h2 class=&quot;agd-b1-headline&quot;&gt;Unlock exclusive deals, only in the Agoda app!&lt;/h2&gt;
+
+          &lt;div class=&quot;agd-coupon agd-coupon--hotel&quot;&gt;
+            &lt;div class=&quot;agd-coupon__icon&quot;&gt;&lt;img src=&quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/icon_hotel_5e5a.svg&quot; alt=&quot;&quot; /&gt;&lt;/div&gt;
+            &lt;div class=&quot;agd-coupon__text&quot;&gt;
+              &lt;div class=&quot;agd-coupon__label&quot;&gt;Hotel Discount Coupon&lt;/div&gt;
+              &lt;div class=&quot;agd-coupon__value&quot;&gt;Up to 17% off&lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class=&quot;agd-coupon agd-coupon--flights&quot;&gt;
+            &lt;div class=&quot;agd-coupon__icon&quot;&gt;&lt;img src=&quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/icon_flight_ba5d.svg&quot; alt=&quot;&quot; /&gt;&lt;/div&gt;
+            &lt;div class=&quot;agd-coupon__text&quot;&gt;
+              &lt;div class=&quot;agd-coupon__label&quot;&gt;Flights Discount Coupon&lt;/div&gt;
+              &lt;div class=&quot;agd-coupon__value&quot;&gt;Up to 7% off&lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          &lt;div class=&quot;agd-coupon agd-coupon--activities&quot;&gt;
+            &lt;div class=&quot;agd-coupon__icon&quot;&gt;&lt;img src=&quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/icon_ferris_wheel_9769.svg&quot; alt=&quot;&quot; /&gt;&lt;/div&gt;
+            &lt;div class=&quot;agd-coupon__text&quot;&gt;
+              &lt;div class=&quot;agd-coupon__label&quot;&gt;Activities Discount Coupon&lt;/div&gt;
+              &lt;div class=&quot;agd-coupon__value&quot;&gt;Up to 20% off&lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;agd-b1-right&quot;&gt;
+          &lt;h3 class=&quot;agd-b1-scan&quot;&gt;Scan to install&lt;/h3&gt;
+          &lt;img class=&quot;agd-b1-qr&quot; src=&quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/qr_b1_c93f.png&quot; alt=&quot;Scan to install&quot; /&gt;
+          &lt;div class=&quot;agd-b1-stores&quot;&gt;
+            &lt;img src=&quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/badge_apple_app_store_aab0.svg&quot; alt=&quot;Download on the App Store&quot; /&gt;
+            &lt;img src=&quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/badge_google_play_6358.svg&quot; alt=&quot;Get it on Google Play&quot; /&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;img class=&quot;agd-hero-suitcase&quot; src=&quot;https://cdn6.agoda.net/cdn-custmkt/popupmkt/custmkt-6983/suitcase_illustration_5200.png&quot; alt=&quot;&quot; /&gt;
+  &lt;/div&gt;
+
+  &lt;script&gt;
+    (function () {
+      var overlay = document.currentScript &amp;&amp; document.currentScript.closest('.agd-custmkt-6983');
+      if (!overlay) overlay = document.querySelector('.agd-custmkt-6983[data-variant=&quot;B1&quot;]');
+      if (!overlay) return;
+
+      var dismissDuration = 300;
+
+      // Animate in: same 300ms delay as the helper's showCuscoNotification().
+      setTimeout(function () {
+        overlay.classList.add('show');
+      }, dismissDuration);
+
+      // Animate out, then remove from the DOM (helper's hideCuscoPopup()).
+      var closing = false;
+      function dismiss() {
+        if (closing) return;
+        closing = true;
+        overlay.classList.remove('show');
+        setTimeout(function () {
+          overlay.parentNode &amp;&amp; overlay.parentNode.removeChild(overlay);
+          window.jsBridge.closeMessage();
+        }, dismissDuration);
+      }
+
+      var closeBtn = overlay.querySelector('.agd-close');
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          window.jsBridge.logClick('X');
+          dismiss();
+        });
+      }
+
+      // Click-outside-the-card dismisses too.
+      overlay.addEventListener('click', function (e) {
+        // Anything that is not inside the white card dismisses (the transparent
+        // 905x502 .agd-modal canvas around the card must not swallow the click).
+        if (!e.target.closest('.agd-card')) {
+          window.jsBridge.logClick('overlay');
+          dismiss();
+        }
+      });
+    })();
+  &lt;/script&gt;
+&lt;/div&gt;" sandbox="allow-scripts allow-same-origin allow-top-navigation-by-user-activation" title="Popup Content" style="width: 100%; height: 100%; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; position: absolute; inset: 0px; z-index: 1050; pointer-events: auto;"></iframe>
+  (Session info: MicrosoftEdge=158.0.4370.61)
+Build info: version: '4.52.0', revision: '5b37fd4 5b37fd4d98c08d6a43a0790417f91b8f6f32fb5c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.13'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [91f3738239937712f55e19db2760ff4e, clickElement {id=f.4234C817431358E362051B79ACB98B74.d.1AB03111FFFBA5FDBFEF6BA88CC5E1ED.e.72}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 17440, ms:edgeOptions: {debuggerAddress: localhost:53694}, msedge: {msedgedriverVersion: 158.0.4370.61 (933a6f1fcbad..., userDataDir: C:\Users\rusai\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53694/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (91f3738239937712f55e19db2760ff4e)] -> css selector: [data-selenium='checkInText']]
+Session ID: 91f3738239937712f55e19db2760ff4e
+                org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)org.xyz.automation.abc.Calendars.calendar_icon(Calendars.java:35)java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)java.base/java.lang.reflect.Method.invoke(Method.java:580)org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)java.base/java.util.ArrayList.forEach(ArrayList.java:1596)org.testng.TestRunner.privateRun(TestRunner.java:741)org.testng.TestRunner.run(TestRunner.java:616)org.testng.SuiteRunner.runTest(SuiteRunner.java:421)org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)org.testng.SuiteRunner.run(SuiteRunner.java:312)org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)org.testng.TestNG.runSuitesLocally(TestNG.java:1208)org.testng.TestNG.runSuites(TestNG.java:1112)org.testng.TestNG.run(TestNG.java:1079)org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </failure>
+    </testcase>
+
+
+</testsuite>

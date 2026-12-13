@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="6.477">
+    <properties></properties>
+
+
+
+            <testcase
+                name="validate_registration_functionality"
+                time="6.477"
+                classname="org.xyz.automation.abc.RediffMail">
+            </testcase>
+</testsuite>

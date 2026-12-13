@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+<listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+</listeners>
+
+ 
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="org.xyz.automation.abc.KeyboardMouseWindowsAlertsFarames"/>
+      <class name="org.xyz.automation.abc.SecondAutomation"/>
+      <class name="testngdemo.TestScenario2"/>
+      <class name="testngdemo.TestScenario3"/>
+      <class name="testngdemo.TestScenario1"/>
+      <class name="org.xyz.automation.abc.FirstAutomation"/>
+      <class name="testngdemo.TestScenario4"/>
+      <class name="testngdemo.TestScenario5"/>
+      <class name="org.xyz.automation.abc.ProductList_Webelements"/>
+      <class name="org.xyz.automation.abc.CaptureScreenshot"/>
+      <class name="org.xyz.automation.abc.Calendars"/>
+      <class name="org.xyz.automation.abc.HandlingBrowser"/>
+      <class name="org.xyz.automation.abc.SauceDemo"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
