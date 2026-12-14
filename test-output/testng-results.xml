@@ -1,25 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-13T10:03:53 PST" name="Default suite" finished-at="2026-12-13T10:04:03 PST" duration-ms="10029">
+  <suite started-at="2026-12-13T19:22:22 PST" name="Default suite" finished-at="2026-12-13T19:22:52 PST" duration-ms="30050">
     <groups>
     </groups>
-    <test started-at="2026-12-13T10:03:53 PST" name="Default test" finished-at="2026-12-13T10:04:03 PST" duration-ms="10029">
-      <class name="org.xyz.automation.abc.RediffMail">
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:org.xyz.automation.abc.RediffMail@26794848]" started-at="2026-12-13T10:03:53 PST" name="launchBrowser" finished-at="2026-12-13T10:03:57 PST" duration-ms="3506" status="PASS">
+    <test started-at="2026-12-13T19:22:22 PST" name="Default test" finished-at="2026-12-13T19:22:52 PST" duration-ms="30050">
+      <class name="org.wipro.auto.saucedemo.testcase.RegisterScenario">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:22 PST" name="launchBrowser" finished-at="2026-12-13T19:22:27 PST" duration-ms="4264" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method signature="validate_registration_functionality()[pri:0, instance:org.xyz.automation.abc.RediffMail@26794848]" started-at="2026-12-13T10:03:57 PST" name="validate_registration_functionality" finished-at="2026-12-13T10:04:03 PST" duration-ms="6477" status="PASS">
+        <test-method signature="tc03_validate_register_functionality_valid_credentials()[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:27 PST" name="tc03_validate_register_functionality_valid_credentials" finished-at="2026-12-13T19:22:30 PST" duration-ms="3748" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- validate_registration_functionality -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:org.xyz.automation.abc.RediffMail@26794848]" started-at="2026-12-13T10:04:03 PST" name="closeBrowser" finished-at="2026-12-13T10:04:03 PST" duration-ms="0" status="PASS">
+        </test-method> <!-- tc03_validate_register_functionality_valid_credentials -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:30 PST" name="closeBrowser" finished-at="2026-12-13T19:22:30 PST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-      </class> <!-- org.xyz.automation.abc.RediffMail -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:30 PST" name="launchBrowser" finished-at="2026-12-13T19:22:33 PST" duration-ms="2809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="tc04_validate_register_functionality_valid_credentials(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:33 PST" name="tc04_validate_register_functionality_valid_credentials" data-provider="register" finished-at="2026-12-13T19:22:38 PST" duration-ms="4465" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Nur]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[nur@rediffmail]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[07]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_validate_register_functionality_valid_credentials -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:38 PST" name="closeBrowser" finished-at="2026-12-13T19:22:38 PST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:38 PST" name="launchBrowser" finished-at="2026-12-13T19:22:41 PST" duration-ms="3125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="tc04_validate_register_functionality_valid_credentials(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:41 PST" name="tc04_validate_register_functionality_valid_credentials" data-provider="register" finished-at="2026-12-13T19:22:45 PST" duration-ms="4110" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Farid]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[farid@rediffmail]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[09]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_validate_register_functionality_valid_credentials -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:45 PST" name="launchBrowser" finished-at="2026-12-13T19:22:48 PST" duration-ms="3141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:45 PST" name="closeBrowser" finished-at="2026-12-13T19:22:45 PST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method signature="tc04_validate_register_functionality_valid_credentials(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:48 PST" name="tc04_validate_register_functionality_valid_credentials" data-provider="register" finished-at="2026-12-13T19:22:52 PST" duration-ms="4324" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Aleen]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[aleen@rediffmail]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_validate_register_functionality_valid_credentials -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:org.wipro.auto.saucedemo.testcase.RegisterScenario@3d285d7e]" started-at="2026-12-13T19:22:52 PST" name="closeBrowser" finished-at="2026-12-13T19:22:52 PST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- org.wipro.auto.saucedemo.testcase.RegisterScenario -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
